@@ -1,6 +1,6 @@
 {
-  "updated_at": "الأربعاء 2 ديسمبر 2026 - 02:34 ص (توقيت مصر)",
-  "updated_ms": 1796168084781,
+  "updated_at": "الأربعاء 2 ديسمبر 2026 - 09:28 م (توقيت مصر)",
+  "updated_ms": 1796236080168,
   "config": {
     "trainees": [
       {
@@ -251,7 +251,7 @@
           "url": "https://atcoder.jp/users/Isabella_",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 419 يوم",
+          "last_seen_str": "منذ 420 يوم",
           "last_seen_ms": 1759940672000,
           "acAll": 1,
           "attAll": 1,
@@ -3183,48 +3183,48 @@
       "avatar": "https://cdn.vjudge.net.cn/user/avatar/832169?v=1719630988",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 2 يوم (29-11-2026 09:54 PM)",
-      "last_seen_ms": 1795978459000,
+      "last_seen_str": "منذ 4 ساعة (05:23 م)",
+      "last_seen_ms": 1796221415000,
       "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 612,
-      "all_time_score": 177127,
+      "all_time_score": 177147,
       "avg_difficulty": 1275,
       "max_difficulty": 2400,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 6,
         "subs": 13,
-        "time_minutes": 225,
-        "time_str": "3 س و 45 د",
-        "sessions": 11,
+        "time_minutes": 220,
+        "time_str": "3 س و 40 د",
+        "sessions": 10,
         "problem_points": 915,
         "avg_difficulty": 1033,
         "max_difficulty": 1500,
         "hardest_problem": "CodeForces 1391C (1500)",
-        "score": 1370
+        "score": 1350
       },
       "month": {
         "solved": 8,
         "subs": 19,
-        "time_minutes": 319,
-        "time_str": "5 س و 19 د",
-        "sessions": 16,
+        "time_minutes": 324,
+        "time_str": "5 س و 24 د",
+        "sessions": 17,
         "problem_points": 1665,
         "avg_difficulty": 1162,
         "max_difficulty": 1700,
         "hardest_problem": "CodeForces 489D (1700)",
-        "score": 2319
+        "score": 2339
       },
       "peak_hours_str": "الذروة حوالي 06:00 م (مساءً (6م-12ص))",
       "platforms": {
@@ -3263,27 +3263,27 @@
           "url": "https://codeforces.com/profile/Lumino",
           "extra": "Rating: 1215 (pupil)",
           "is_online": false,
-          "last_seen_str": "منذ 2 يوم",
-          "last_seen_ms": 1795978459000,
+          "last_seen_str": "منذ 4 س",
+          "last_seen_ms": 1796221415000,
           "acAll": 98,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 6,
             "subs": 13,
-            "time_str": "3 س و 45 د",
-            "time_minutes": 225
+            "time_str": "3 س و 40 د",
+            "time_minutes": 220
           },
           "month": {
             "solved": 7,
             "subs": 14,
-            "time_str": "4 س و 15 د",
-            "time_minutes": 255
+            "time_str": "4 س و 20 د",
+            "time_minutes": 260
           }
         },
         "AtCoder": {
@@ -3317,6 +3317,48 @@
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "05:18 م",
+          "end_str": "05:23 م",
+          "start_ms": 1796221115000,
+          "end_ms": 1796221415000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796221415000,
+              "time_str": "05:23:35 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/Lumino",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-11-29",
           "month_iso": "2026-11",
@@ -5834,48 +5876,6 @@
               "prob_points": 0
             }
           ]
-        },
-        {
-          "date_iso": "2026-10-24",
-          "month_iso": "2026-10",
-          "date_str": "السبت 24 أكتوبر 2026",
-          "start_str": "03:40 م",
-          "end_str": "03:45 م",
-          "start_ms": 1792845629000,
-          "end_ms": 1792845929000,
-          "duration_minutes": 5,
-          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
-          "submissions_count": 0,
-          "accepted_count": 0,
-          "pings_count": 1,
-          "problem_points": 0,
-          "score": 20,
-          "problems": [],
-          "platform_breakdown": {
-            "Codeforces": {
-              "duration_minutes": 5,
-              "duration_str": "5 دقيقة",
-              "subs_count": 0,
-              "ac_count": 0,
-              "pings_count": 1
-            }
-          },
-          "timeline": [
-            {
-              "time": 1792845929000,
-              "time_str": "03:45:29 م",
-              "platform": "Codeforces",
-              "type": "online_ping",
-              "probNum": "تصفح المنصة",
-              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
-              "problemUrl": "https://codeforces.com/profile/Lumino",
-              "status": "Online",
-              "is_ac": false,
-              "difficulty": 0,
-              "diff_tier": "",
-              "prob_points": 0
-            }
-          ]
         }
       ]
     },
@@ -5891,7 +5891,7 @@
       "avatar": "https://cdn.vjudge.net.cn/user/avatar/834517?v=1707590835",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 6 ساعة (07:44 م)",
+      "last_seen_str": "منذ 1 يوم (01-12-2026 07:44 PM)",
       "last_seen_ms": 1796143483000,
       "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 544,
@@ -5942,7 +5942,7 @@
           "url": "https://vjudge.net/user/Fatemaelfiky1",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 16 يوم",
+          "last_seen_str": "منذ 17 يوم",
           "last_seen_ms": 1794727322000,
           "acAll": 484,
           "attAll": 515,
@@ -5971,7 +5971,7 @@
           "url": "https://codeforces.com/profile/Zhraa_",
           "extra": "Rating: 1054 (newbie)",
           "is_online": false,
-          "last_seen_str": "منذ 6 س",
+          "last_seen_str": "منذ 1 يوم",
           "last_seen_ms": 1796143483000,
           "acAll": 111,
           "attAll": 200,
@@ -9354,7 +9354,7 @@
           "url": "https://vjudge.net/user/Amr2Khaled",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 28 يوم",
+          "last_seen_str": "منذ 29 يوم",
           "last_seen_ms": 1793663418000,
           "acAll": 302,
           "attAll": 321,
@@ -9412,7 +9412,7 @@
           "url": "https://atcoder.jp/users/SHANKS_A",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 62 يوم",
+          "last_seen_str": "منذ 63 يوم",
           "last_seen_ms": 1790784199000,
           "acAll": 1,
           "attAll": 2,
@@ -12813,48 +12813,48 @@
       "avatar": "https://cn.cravatar.com/avatar/4a47b3b2c8db6ecbdbef91d74c317beb?d=retro",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 19 ساعة (06:43 ص)",
-      "last_seen_ms": 1796096621000,
+      "last_seen_str": "منذ 4 ساعة (05:04 م)",
+      "last_seen_ms": 1796220299000,
       "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 873,
-      "all_time_score": 367614,
+      "all_time_score": 367634,
       "avg_difficulty": 1481,
       "max_difficulty": 2700,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 11,
         "subs": 13,
-        "time_minutes": 230,
-        "time_str": "3 س و 50 د",
-        "sessions": 20,
+        "time_minutes": 220,
+        "time_str": "3 س و 40 د",
+        "sessions": 18,
         "problem_points": 3555,
         "avg_difficulty": 1316,
         "max_difficulty": 2200,
         "hardest_problem": "301D - Yaroslav and Divisors (2200)",
-        "score": 4150
+        "score": 4110
       },
       "month": {
-        "solved": 78,
-        "subs": 135,
-        "time_minutes": 1773,
-        "time_str": "29 س و 33 د",
-        "sessions": 101,
-        "problem_points": 33730,
-        "avg_difficulty": 1537,
+        "solved": 73,
+        "subs": 128,
+        "time_minutes": 1640,
+        "time_str": "27 س و 20 د",
+        "sessions": 98,
+        "problem_points": 31735,
+        "avg_difficulty": 1541,
         "max_difficulty": 2500,
         "hardest_problem": "119D - String Transformation (2500)",
-        "score": 37693
+        "score": 35485
       },
       "peak_hours_str": "الذروة حوالي 01:00 م (ظهراً وعصراً (12ظ-6م))",
       "platforms": {
@@ -12864,7 +12864,7 @@
           "url": "https://vjudge.net/user/Youssef_Saleh",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 26 يوم",
+          "last_seen_str": "منذ 27 يوم",
           "last_seen_ms": 1793855866000,
           "acAll": 477,
           "attAll": 494,
@@ -12893,27 +12893,27 @@
           "url": "https://codeforces.com/profile/nerdev",
           "extra": "Rating: 1327 (pupil)",
           "is_online": false,
-          "last_seen_str": "منذ 19 س",
-          "last_seen_ms": 1796096621000,
+          "last_seen_str": "منذ 4 س",
+          "last_seen_ms": 1796220299000,
           "acAll": 113,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 5,
             "subs": 7,
-            "time_str": "2 س و 39 د",
-            "time_minutes": 159
+            "time_str": "2 س و 29 د",
+            "time_minutes": 149
           },
           "month": {
-            "solved": 57,
-            "subs": 118,
-            "time_str": "26 س و 44 د",
-            "time_minutes": 1604
+            "solved": 52,
+            "subs": 111,
+            "time_str": "24 س و 31 د",
+            "time_minutes": 1471
           }
         },
         "AtCoder": {
@@ -12976,6 +12976,48 @@
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "04:59 م",
+          "end_str": "05:04 م",
+          "start_ms": 1796219999000,
+          "end_ms": 1796220299000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796220299000,
+              "time_str": "05:04:59 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/nerdev",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -14944,64 +14986,6 @@
               "prob_points": 990
             }
           ]
-        },
-        {
-          "date_iso": "2026-11-12",
-          "month_iso": "2026-11",
-          "date_str": "الخميس 12 نوفمبر 2026",
-          "start_str": "06:44 م",
-          "end_str": "07:05 م",
-          "start_ms": 1794498246000,
-          "end_ms": 1794499557000,
-          "duration_minutes": 22,
-          "duration_str": "22 دقيقة (اتصال متواصل)",
-          "submissions_count": 2,
-          "accepted_count": 1,
-          "pings_count": 0,
-          "problem_points": 740,
-          "score": 787,
-          "problems": [
-            "2290E"
-          ],
-          "platform_breakdown": {
-            "Codeforces": {
-              "duration_minutes": 22,
-              "duration_str": "22 دقيقة",
-              "subs_count": 2,
-              "ac_count": 1,
-              "pings_count": 0
-            }
-          },
-          "timeline": [
-            {
-              "time": 1794499557000,
-              "time_str": "07:05:57 م",
-              "platform": "Codeforces",
-              "type": "submission",
-              "probNum": "2290E",
-              "problemName": "2290E - Avalanche",
-              "problemUrl": "https://codeforces.com/contest/2290/problem/E",
-              "status": "Accepted",
-              "is_ac": true,
-              "difficulty": 1970,
-              "diff_tier": "🔥 صعب جداً",
-              "prob_points": 740
-            },
-            {
-              "time": 1794499146000,
-              "time_str": "06:59:06 م",
-              "platform": "Codeforces",
-              "type": "submission",
-              "probNum": "2290E",
-              "problemName": "2290E - Avalanche",
-              "problemUrl": "https://codeforces.com/contest/2290/problem/E",
-              "status": "Wrong Answer",
-              "is_ac": false,
-              "difficulty": 1970,
-              "diff_tier": "🔥 صعب جداً",
-              "prob_points": 740
-            }
-          ]
         }
       ]
     },
@@ -15017,24 +15001,24 @@
       "avatar": "https://cn.cravatar.com/avatar/f74ac3acc34741bea2b45068c8c9eebf?d=identicon",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 4 ساعة (10:15 م)",
-      "last_seen_ms": 1796152533000,
-      "last_problem_str": "[Codeforces] 2241E - Fair and Square (Accepted)",
+      "last_seen_str": "منذ 9 ساعة (11:59 ص)",
+      "last_seen_ms": 1796201984000,
+      "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 490,
-      "all_time_score": 179040,
+      "all_time_score": 179060,
       "avg_difficulty": 1392,
       "max_difficulty": 2700,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 2,
@@ -15049,16 +15033,16 @@
         "score": 1146
       },
       "month": {
-        "solved": 30,
-        "subs": 51,
-        "time_minutes": 722,
-        "time_str": "12 س و 2 د",
-        "sessions": 43,
-        "problem_points": 11670,
-        "avg_difficulty": 1499,
+        "solved": 29,
+        "subs": 48,
+        "time_minutes": 702,
+        "time_str": "11 س و 42 د",
+        "sessions": 42,
+        "problem_points": 10680,
+        "avg_difficulty": 1473,
         "max_difficulty": 2300,
         "hardest_problem": "106706M - Power of 3afweya (2300)",
-        "score": 13292
+        "score": 12252
       },
       "peak_hours_str": "الذروة حوالي 06:00 م (فجر / ليل متأخر (12ص-6ص))",
       "platforms": {
@@ -15068,7 +15052,7 @@
           "url": "https://vjudge.net/user/abdelhamid1",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 24 يوم",
+          "last_seen_str": "منذ 25 يوم",
           "last_seen_ms": 1794031777000,
           "acAll": 360,
           "attAll": 385,
@@ -15097,15 +15081,15 @@
           "url": "https://codeforces.com/profile/Abdelhamid_",
           "extra": "Rating: 1449 (specialist)",
           "is_online": false,
-          "last_seen_str": "منذ 4 س",
-          "last_seen_ms": 1796152533000,
+          "last_seen_str": "منذ 9 س",
+          "last_seen_ms": 1796201984000,
           "acAll": 102,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 2,
@@ -15114,10 +15098,10 @@
             "time_minutes": 86
           },
           "month": {
-            "solved": 17,
-            "subs": 34,
-            "time_str": "9 س و 56 د",
-            "time_minutes": 596
+            "solved": 16,
+            "subs": 30,
+            "time_str": "9 س و 35 د",
+            "time_minutes": 575
           }
         },
         "AtCoder": {
@@ -15126,7 +15110,7 @@
           "url": "https://atcoder.jp/users/Abdelhamid",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 24 يوم",
+          "last_seen_str": "منذ 25 يوم",
           "last_seen_ms": 1794031136000,
           "acAll": 59,
           "attAll": 95,
@@ -15151,6 +15135,48 @@
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "11:54 ص",
+          "end_str": "11:59 ص",
+          "start_ms": 1796201684000,
+          "end_ms": 1796201984000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796201984000,
+              "time_str": "11:59:44 ص",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/Abdelhamid_",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -17662,48 +17688,6 @@
               "prob_points": 0
             }
           ]
-        },
-        {
-          "date_iso": "2026-11-01",
-          "month_iso": "2026-11",
-          "date_str": "الأحد 1 نوفمبر 2026",
-          "start_str": "02:19 ص",
-          "end_str": "02:24 ص",
-          "start_ms": 1793488796000,
-          "end_ms": 1793489096000,
-          "duration_minutes": 5,
-          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
-          "submissions_count": 0,
-          "accepted_count": 0,
-          "pings_count": 1,
-          "problem_points": 0,
-          "score": 20,
-          "problems": [],
-          "platform_breakdown": {
-            "Codeforces": {
-              "duration_minutes": 5,
-              "duration_str": "5 دقيقة",
-              "subs_count": 0,
-              "ac_count": 0,
-              "pings_count": 1
-            }
-          },
-          "timeline": [
-            {
-              "time": 1793489096000,
-              "time_str": "02:24:56 ص",
-              "platform": "Codeforces",
-              "type": "online_ping",
-              "probNum": "تصفح المنصة",
-              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
-              "problemUrl": "https://codeforces.com/profile/Abdelhamid_",
-              "status": "Online",
-              "is_ac": false,
-              "difficulty": 0,
-              "diff_tier": "",
-              "prob_points": 0
-            }
-          ]
         }
       ]
     },
@@ -17719,48 +17703,48 @@
       "avatar": "https://cdn.vjudge.net.cn/user/avatar/831813?v=1727281407",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 23 ساعة (03:22 ص)",
-      "last_seen_ms": 1796084544000,
-      "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
-      "all_time_ac": 411,
-      "all_time_score": 113883,
-      "avg_difficulty": 1295,
+      "last_seen_str": "منذ 34 دقيقة (08:53 م)",
+      "last_seen_ms": 1796233996000,
+      "last_problem_str": "[Codeforces] 1955D - Inaccurate Subsequence Search (Accepted)",
+      "all_time_ac": 412,
+      "all_time_score": 114227,
+      "avg_difficulty": 1296,
       "max_difficulty": 2300,
       "today": {
-        "solved": 0,
-        "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
-        "problem_points": 0,
-        "avg_difficulty": 0,
-        "max_difficulty": 0,
-        "hardest_problem": "—",
-        "score": 0
+        "solved": 1,
+        "subs": 1,
+        "time_minutes": 15,
+        "time_str": "15 دقيقة",
+        "sessions": 1,
+        "problem_points": 280,
+        "avg_difficulty": 1400,
+        "max_difficulty": 1400,
+        "hardest_problem": "1955D - Inaccurate Subsequence Search (1400)",
+        "score": 315
       },
       "week": {
-        "solved": 7,
-        "subs": 16,
-        "time_minutes": 161,
-        "time_str": "2 س و 41 د",
+        "solved": 8,
+        "subs": 17,
+        "time_minutes": 171,
+        "time_str": "2 س و 51 د",
         "sessions": 10,
-        "problem_points": 2250,
+        "problem_points": 2530,
         "avg_difficulty": 1400,
         "max_difficulty": 2000,
         "hardest_problem": "102397E - Bashar and the bad land (Hard) (2000)",
-        "score": 2641
+        "score": 2936
       },
       "month": {
-        "solved": 48,
-        "subs": 80,
-        "time_minutes": 939,
-        "time_str": "15 س و 39 د",
-        "sessions": 53,
-        "problem_points": 14480,
-        "avg_difficulty": 1396,
+        "solved": 47,
+        "subs": 79,
+        "time_minutes": 924,
+        "time_str": "15 س و 24 د",
+        "sessions": 52,
+        "problem_points": 14245,
+        "avg_difficulty": 1398,
         "max_difficulty": 2300,
         "hardest_problem": "Gym 101028I (2300)",
-        "score": 16614
+        "score": 16344
       },
       "peak_hours_str": "الذروة حوالي 12:00 م (مساءً (6م-12ص))",
       "platforms": {
@@ -17787,10 +17771,10 @@
             "time_minutes": 0
           },
           "month": {
-            "solved": 34,
-            "subs": 57,
-            "time_str": "8 س و 49 د",
-            "time_minutes": 529
+            "solved": 32,
+            "subs": 55,
+            "time_str": "8 س و 19 د",
+            "time_minutes": 499
           }
         },
         "Codeforces": {
@@ -17799,21 +17783,21 @@
           "url": "https://codeforces.com/profile/esoo",
           "extra": "Rating: 997 (newbie)",
           "is_online": false,
-          "last_seen_str": "منذ 23 س",
-          "last_seen_ms": 1796084544000,
-          "acAll": 88,
+          "last_seen_str": "منذ 34 د",
+          "last_seen_ms": 1796233996000,
+          "acAll": 89,
           "attAll": 200,
           "today": {
-            "solved": 0,
-            "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "solved": 1,
+            "subs": 1,
+            "time_str": "15 دقيقة",
+            "time_minutes": 15
           },
           "week": {
-            "solved": 7,
-            "subs": 16,
-            "time_str": "2 س و 41 د",
-            "time_minutes": 161
+            "solved": 8,
+            "subs": 17,
+            "time_str": "2 س و 51 د",
+            "time_minutes": 171
           },
           "month": {
             "solved": 33,
@@ -17824,6 +17808,50 @@
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "08:38 م",
+          "end_str": "08:53 م",
+          "start_ms": 1796233096000,
+          "end_ms": 1796233996000,
+          "duration_minutes": 15,
+          "duration_str": "15 دقيقة (اتصال متواصل)",
+          "submissions_count": 1,
+          "accepted_count": 1,
+          "pings_count": 0,
+          "problem_points": 280,
+          "score": 315,
+          "problems": [
+            "1955D"
+          ],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 15,
+              "duration_str": "15 دقيقة",
+              "subs_count": 1,
+              "ac_count": 1,
+              "pings_count": 0
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796233996000,
+              "time_str": "08:53:16 م",
+              "platform": "Codeforces",
+              "type": "submission",
+              "probNum": "1955D",
+              "problemName": "1955D - Inaccurate Subsequence Search",
+              "problemUrl": "https://codeforces.com/contest/1955/problem/D",
+              "status": "Accepted",
+              "is_ac": true,
+              "difficulty": 1400,
+              "diff_tier": "🟠 فوق المتوسط",
+              "prob_points": 280
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -20404,121 +20432,6 @@
               "prob_points": 235
             }
           ]
-        },
-        {
-          "date_iso": "2026-11-05",
-          "month_iso": "2026-11",
-          "date_str": "الخميس 5 نوفمبر 2026",
-          "start_str": "06:42 م",
-          "end_str": "07:25 م",
-          "start_ms": 1793893357000,
-          "end_ms": 1793895940000,
-          "duration_minutes": 43,
-          "duration_str": "43 دقيقة (اتصال متواصل)",
-          "submissions_count": 6,
-          "accepted_count": 2,
-          "pings_count": 0,
-          "problem_points": 470,
-          "score": 558,
-          "problems": [
-            "524",
-            "574"
-          ],
-          "platform_breakdown": {
-            "VJudge": {
-              "duration_minutes": 43,
-              "duration_str": "43 دقيقة",
-              "subs_count": 6,
-              "ac_count": 2,
-              "pings_count": 0
-            }
-          },
-          "timeline": [
-            {
-              "time": 1793895940000,
-              "time_str": "07:25:40 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "574",
-              "problemName": "UVA 574",
-              "problemUrl": "https://vjudge.net/problem/UVA-574",
-              "status": "Accepted",
-              "is_ac": true,
-              "difficulty": 1350,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 235
-            },
-            {
-              "time": 1793895825000,
-              "time_str": "07:23:45 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "574",
-              "problemName": "UVA 574",
-              "problemUrl": "https://vjudge.net/problem/UVA-574",
-              "status": "Wrong answer",
-              "is_ac": false,
-              "difficulty": 1350,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 235
-            },
-            {
-              "time": 1793894721000,
-              "time_str": "07:05:21 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "524",
-              "problemName": "UVA 524",
-              "problemUrl": "https://vjudge.net/problem/UVA-524",
-              "status": "Accepted",
-              "is_ac": true,
-              "difficulty": 1350,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 235
-            },
-            {
-              "time": 1793894618000,
-              "time_str": "07:03:38 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "524",
-              "problemName": "UVA 524",
-              "problemUrl": "https://vjudge.net/problem/UVA-524",
-              "status": "Presentation Error",
-              "is_ac": false,
-              "difficulty": 1350,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 235
-            },
-            {
-              "time": 1793894522000,
-              "time_str": "07:02:02 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "524",
-              "problemName": "UVA 524",
-              "problemUrl": "https://vjudge.net/problem/UVA-524",
-              "status": "Wrong answer",
-              "is_ac": false,
-              "difficulty": 1350,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 235
-            },
-            {
-              "time": 1793894257000,
-              "time_str": "06:57:37 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "524",
-              "problemName": "UVA 524",
-              "problemUrl": "https://vjudge.net/problem/UVA-524",
-              "status": "Wrong answer",
-              "is_ac": false,
-              "difficulty": 1350,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 235
-            }
-          ]
         }
       ]
     },
@@ -20534,48 +20447,48 @@
       "avatar": "https://cn.cravatar.com/avatar/d1e24aecb3ef856a48af9732d0c08966?d=identicon",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 14 ساعة (11:49 ص)",
-      "last_seen_ms": 1796114953000,
+      "last_seen_str": "منذ 2 ساعة (06:40 م)",
+      "last_seen_ms": 1796226051000,
       "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 536,
-      "all_time_score": 182386,
+      "all_time_score": 182406,
       "avg_difficulty": 1360,
       "max_difficulty": 2500,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 4,
         "subs": 4,
-        "time_minutes": 135,
-        "time_str": "2 س و 15 د",
-        "sessions": 13,
+        "time_minutes": 140,
+        "time_str": "2 س و 20 د",
+        "sessions": 14,
         "problem_points": 990,
         "avg_difficulty": 1270,
         "max_difficulty": 1690,
         "hardest_problem": "2292D - Unexpected Precipitation (1690)",
-        "score": 1340
+        "score": 1360
       },
       "month": {
         "solved": 31,
         "subs": 44,
-        "time_minutes": 767,
-        "time_str": "12 س و 47 د",
-        "sessions": 54,
+        "time_minutes": 772,
+        "time_str": "12 س و 52 د",
+        "sessions": 55,
         "problem_points": 10215,
         "avg_difficulty": 1402,
         "max_difficulty": 2500,
         "hardest_problem": "2290G1 - Lakeside Trail (Easy Version) (2500)",
-        "score": 12012
+        "score": 12032
       },
       "peak_hours_str": "الذروة حوالي 06:00 م (مساءً (6م-12ص))",
       "platforms": {
@@ -20614,27 +20527,27 @@
           "url": "https://codeforces.com/profile/Mo_hab",
           "extra": "Rating: 1405 (specialist)",
           "is_online": false,
-          "last_seen_str": "منذ 14 س",
-          "last_seen_ms": 1796114953000,
+          "last_seen_str": "منذ 2 س",
+          "last_seen_ms": 1796226051000,
           "acAll": 145,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 4,
             "subs": 4,
-            "time_str": "2 س و 15 د",
-            "time_minutes": 135
+            "time_str": "2 س و 20 د",
+            "time_minutes": 140
           },
           "month": {
             "solved": 18,
             "subs": 20,
-            "time_str": "8 س و 58 د",
-            "time_minutes": 538
+            "time_str": "9 س و 3 د",
+            "time_minutes": 543
           }
         },
         "AtCoder": {
@@ -20668,6 +20581,48 @@
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "06:35 م",
+          "end_str": "06:40 م",
+          "start_ms": 1796225751000,
+          "end_ms": 1796226051000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796226051000,
+              "time_str": "06:40:51 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/Mo_hab",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -22854,50 +22809,6 @@
               "prob_points": 235
             }
           ]
-        },
-        {
-          "date_iso": "2026-11-05",
-          "month_iso": "2026-11",
-          "date_str": "الخميس 5 نوفمبر 2026",
-          "start_str": "09:29 ص",
-          "end_str": "09:44 ص",
-          "start_ms": 1793860144000,
-          "end_ms": 1793861044000,
-          "duration_minutes": 15,
-          "duration_str": "15 دقيقة (اتصال متواصل)",
-          "submissions_count": 1,
-          "accepted_count": 0,
-          "pings_count": 0,
-          "problem_points": 0,
-          "score": 35,
-          "problems": [
-            "agc040_e"
-          ],
-          "platform_breakdown": {
-            "VJudge": {
-              "duration_minutes": 15,
-              "duration_str": "15 دقيقة",
-              "subs_count": 1,
-              "ac_count": 0,
-              "pings_count": 0
-            }
-          },
-          "timeline": [
-            {
-              "time": 1793861044000,
-              "time_str": "09:44:04 ص",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "agc040_e",
-              "problemName": "AtCoder agc040_e",
-              "problemUrl": "https://vjudge.net/problem/AtCoder-agc040_e",
-              "status": "Wrong Answer",
-              "is_ac": false,
-              "difficulty": 4300,
-              "diff_tier": "👑 ماستر",
-              "prob_points": 2220
-            }
-          ]
         }
       ]
     },
@@ -22913,48 +22824,48 @@
       "avatar": "https://cdn.vjudge.net.cn/user/avatar/866046?v=1760446814",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 14 ساعة (12:26 م)",
-      "last_seen_ms": 1796117218000,
-      "last_problem_str": "[Codeforces] 381A - Sereja and Dima (Accepted)",
+      "last_seen_str": "منذ 8 ساعة (01:22 م)",
+      "last_seen_ms": 1796206968000,
+      "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 856,
-      "all_time_score": 282492,
+      "all_time_score": 282512,
       "avg_difficulty": 1383,
       "max_difficulty": 2600,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 4,
         "subs": 10,
-        "time_minutes": 147,
-        "time_str": "2 س و 27 د",
-        "sessions": 11,
+        "time_minutes": 137,
+        "time_str": "2 س و 17 د",
+        "sessions": 9,
         "problem_points": 2490,
         "avg_difficulty": 1738,
         "max_difficulty": 2500,
         "hardest_problem": "2292G - Soft Memories (2500)",
-        "score": 2852
+        "score": 2812
       },
       "month": {
         "solved": 46,
         "subs": 64,
-        "time_minutes": 654,
-        "time_str": "10 س و 54 د",
-        "sessions": 27,
+        "time_minutes": 659,
+        "time_str": "10 س و 59 د",
+        "sessions": 28,
         "problem_points": 13950,
         "avg_difficulty": 1340,
         "max_difficulty": 2500,
         "hardest_problem": "2292G - Soft Memories (2500)",
-        "score": 15329
+        "score": 15349
       },
       "peak_hours_str": "الذروة حوالي 09:00 م (ظهراً وعصراً (12ظ-6م))",
       "platforms": {
@@ -22993,31 +22904,73 @@
           "url": "https://codeforces.com/profile/PG_Gamal_Kobisy",
           "extra": "Rating: 1618 (expert)",
           "is_online": false,
-          "last_seen_str": "منذ 14 س",
-          "last_seen_ms": 1796117218000,
+          "last_seen_str": "منذ 8 س",
+          "last_seen_ms": 1796206968000,
           "acAll": 107,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 4,
             "subs": 11,
-            "time_str": "2 س و 27 د",
-            "time_minutes": 147
+            "time_str": "2 س و 17 د",
+            "time_minutes": 137
           },
           "month": {
             "solved": 29,
             "subs": 44,
-            "time_str": "8 س و 32 د",
-            "time_minutes": 512
+            "time_str": "8 س و 37 د",
+            "time_minutes": 517
           }
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "01:17 م",
+          "end_str": "01:22 م",
+          "start_ms": 1796206668000,
+          "end_ms": 1796206968000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796206968000,
+              "time_str": "01:22:48 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/PG_Gamal_Kobisy",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -26311,62 +26264,6 @@
               "prob_points": 0
             }
           ]
-        },
-        {
-          "date_iso": "2026-10-22",
-          "month_iso": "2026-10",
-          "date_str": "الخميس 22 أكتوبر 2026",
-          "start_str": "08:35 م",
-          "end_str": "09:00 م",
-          "start_ms": 1792690558000,
-          "end_ms": 1792692042000,
-          "duration_minutes": 25,
-          "duration_str": "25 دقيقة (فتح وتصفح المنصة)",
-          "submissions_count": 0,
-          "accepted_count": 0,
-          "pings_count": 2,
-          "problem_points": 0,
-          "score": 40,
-          "problems": [],
-          "platform_breakdown": {
-            "Codeforces": {
-              "duration_minutes": 25,
-              "duration_str": "25 دقيقة",
-              "subs_count": 0,
-              "ac_count": 0,
-              "pings_count": 2
-            }
-          },
-          "timeline": [
-            {
-              "time": 1792692042000,
-              "time_str": "09:00:42 م",
-              "platform": "Codeforces",
-              "type": "online_ping",
-              "probNum": "تصفح المنصة",
-              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
-              "problemUrl": "https://codeforces.com/profile/PG_Gamal_Kobisy",
-              "status": "Online",
-              "is_ac": false,
-              "difficulty": 0,
-              "diff_tier": "",
-              "prob_points": 0
-            },
-            {
-              "time": 1792690858000,
-              "time_str": "08:40:58 م",
-              "platform": "Codeforces",
-              "type": "online_ping",
-              "probNum": "تصفح المنصة",
-              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
-              "problemUrl": "https://codeforces.com/profile/PG_Gamal_Kobisy",
-              "status": "Online",
-              "is_ac": false,
-              "difficulty": 0,
-              "diff_tier": "",
-              "prob_points": 0
-            }
-          ]
         }
       ]
     },
@@ -26382,48 +26279,48 @@
       "avatar": "https://cn.cravatar.com/avatar/695422926fd522b3c73a6ac28362396c?d=monsterid",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 6 ساعة (08:33 م)",
-      "last_seen_ms": 1796146415000,
+      "last_seen_str": "منذ 7 ساعة (02:09 م)",
+      "last_seen_ms": 1796209740000,
       "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 524,
-      "all_time_score": 363294,
+      "all_time_score": 363314,
       "avg_difficulty": 1897,
       "max_difficulty": 3500,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 30,
-        "time_str": "30 دقيقة",
-        "sessions": 6,
+        "time_minutes": 35,
+        "time_str": "35 دقيقة",
+        "sessions": 7,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 120
+        "score": 140
       },
       "month": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 212,
-        "time_str": "3 س و 32 د",
-        "sessions": 31,
+        "time_minutes": 202,
+        "time_str": "3 س و 22 د",
+        "sessions": 29,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 677
+        "score": 637
       },
       "peak_hours_str": "الذروة حوالي 10:00 م (فجر / ليل متأخر (12ص-6ص))",
       "platforms": {
@@ -26433,7 +26330,7 @@
           "url": "https://vjudge.net/user/4aii_Blabn",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 109 يوم",
+          "last_seen_str": "منذ 110 يوم",
           "last_seen_ms": 1786731900000,
           "acAll": 421,
           "attAll": 449,
@@ -26462,31 +26359,73 @@
           "url": "https://codeforces.com/profile/4aii_Blabn",
           "extra": "Rating: 1908 (candidate master)",
           "is_online": false,
-          "last_seen_str": "منذ 6 س",
-          "last_seen_ms": 1796146415000,
+          "last_seen_str": "منذ 7 س",
+          "last_seen_ms": 1796209740000,
           "acAll": 120,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 0,
             "subs": 0,
-            "time_str": "30 دقيقة",
-            "time_minutes": 30
+            "time_str": "35 دقيقة",
+            "time_minutes": 35
           },
           "month": {
             "solved": 0,
             "subs": 0,
-            "time_str": "3 س و 32 د",
-            "time_minutes": 212
+            "time_str": "3 س و 22 د",
+            "time_minutes": 202
           }
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "02:04 م",
+          "end_str": "02:09 م",
+          "start_ms": 1796209440000,
+          "end_ms": 1796209740000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796209740000,
+              "time_str": "02:09:00 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/4aii_Blabn",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -28390,48 +28329,6 @@
               "prob_points": 0
             }
           ]
-        },
-        {
-          "date_iso": "2026-10-26",
-          "month_iso": "2026-10",
-          "date_str": "الإثنين 26 أكتوبر 2026",
-          "start_str": "03:14 م",
-          "end_str": "03:19 م",
-          "start_ms": 1793016841000,
-          "end_ms": 1793017141000,
-          "duration_minutes": 5,
-          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
-          "submissions_count": 0,
-          "accepted_count": 0,
-          "pings_count": 1,
-          "problem_points": 0,
-          "score": 20,
-          "problems": [],
-          "platform_breakdown": {
-            "Codeforces": {
-              "duration_minutes": 5,
-              "duration_str": "5 دقيقة",
-              "subs_count": 0,
-              "ac_count": 0,
-              "pings_count": 1
-            }
-          },
-          "timeline": [
-            {
-              "time": 1793017141000,
-              "time_str": "03:19:01 م",
-              "platform": "Codeforces",
-              "type": "online_ping",
-              "probNum": "تصفح المنصة",
-              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
-              "problemUrl": "https://codeforces.com/profile/4aii_Blabn",
-              "status": "Online",
-              "is_ac": false,
-              "difficulty": 0,
-              "diff_tier": "",
-              "prob_points": 0
-            }
-          ]
         }
       ]
     },
@@ -28447,48 +28344,48 @@
       "avatar": "https://cn.cravatar.com/avatar/4c020b604e14f4c829a0e56dca4f9133?d=robohash",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 3 ساعة (11:23 م)",
-      "last_seen_ms": 1796156606000,
-      "last_problem_str": "[Codeforces] 106495C - Cactus Simple Path Queries (Accepted)",
+      "last_seen_str": "منذ 6 ساعة (02:41 م)",
+      "last_seen_ms": 1796211691000,
+      "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 684,
-      "all_time_score": 267214,
+      "all_time_score": 267234,
       "avg_difficulty": 1386,
       "max_difficulty": 3100,
       "today": {
         "solved": 0,
         "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
+        "time_minutes": 5,
+        "time_str": "5 دقيقة",
+        "sessions": 1,
         "problem_points": 0,
         "avg_difficulty": 0,
         "max_difficulty": 0,
         "hardest_problem": "—",
-        "score": 0
+        "score": 20
       },
       "week": {
         "solved": 1,
         "subs": 1,
-        "time_minutes": 20,
-        "time_str": "20 دقيقة",
-        "sessions": 2,
+        "time_minutes": 25,
+        "time_str": "25 دقيقة",
+        "sessions": 3,
         "problem_points": 400,
         "avg_difficulty": 1600,
         "max_difficulty": 1600,
         "hardest_problem": "106495C - Cactus Simple Path Queries (1600)",
-        "score": 455
+        "score": 475
       },
       "month": {
         "solved": 2,
         "subs": 2,
-        "time_minutes": 55,
-        "time_str": "55 دقيقة",
-        "sessions": 7,
+        "time_minutes": 60,
+        "time_str": "1 ساعة",
+        "sessions": 8,
         "problem_points": 560,
         "avg_difficulty": 1350,
         "max_difficulty": 1600,
         "hardest_problem": "106495C - Cactus Simple Path Queries (1600)",
-        "score": 730
+        "score": 750
       },
       "peak_hours_str": "الذروة حوالي 10:00 ص (ظهراً وعصراً (12ظ-6م))",
       "platforms": {
@@ -28498,7 +28395,7 @@
           "url": "https://vjudge.net/user/seiflashin",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 36 يوم",
+          "last_seen_str": "منذ 37 يوم",
           "last_seen_ms": 1793004396000,
           "acAll": 519,
           "attAll": 539,
@@ -28527,27 +28424,27 @@
           "url": "https://codeforces.com/profile/seiflashin",
           "extra": "Rating: 1407 (specialist)",
           "is_online": false,
-          "last_seen_str": "منذ 3 س",
-          "last_seen_ms": 1796156606000,
+          "last_seen_str": "منذ 6 س",
+          "last_seen_ms": 1796211691000,
           "acAll": 90,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 1,
             "subs": 1,
-            "time_str": "20 دقيقة",
-            "time_minutes": 20
+            "time_str": "25 دقيقة",
+            "time_minutes": 25
           },
           "month": {
             "solved": 2,
             "subs": 2,
-            "time_str": "55 دقيقة",
-            "time_minutes": 55
+            "time_str": "1 ساعة",
+            "time_minutes": 60
           }
         },
         "AtCoder": {
@@ -28556,7 +28453,7 @@
           "url": "https://atcoder.jp/users/seiflashin",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 41 يوم",
+          "last_seen_str": "منذ 42 يوم",
           "last_seen_ms": 1792595845000,
           "acAll": 100,
           "attAll": 200,
@@ -28581,6 +28478,48 @@
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "02:36 م",
+          "end_str": "02:41 م",
+          "start_ms": 1796211391000,
+          "end_ms": 1796211691000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796211691000,
+              "time_str": "02:41:31 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/seiflashin",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-12-01",
           "month_iso": "2026-12",
@@ -30928,50 +30867,6 @@
               "prob_points": 130
             }
           ]
-        },
-        {
-          "date_iso": "2026-09-13",
-          "month_iso": "2026-09",
-          "date_str": "الأحد 13 سبتمبر 2026",
-          "start_str": "07:55 م",
-          "end_str": "08:10 م",
-          "start_ms": 1789318551000,
-          "end_ms": 1789319451000,
-          "duration_minutes": 15,
-          "duration_str": "15 دقيقة (اتصال متواصل)",
-          "submissions_count": 1,
-          "accepted_count": 1,
-          "pings_count": 0,
-          "problem_points": 80,
-          "score": 115,
-          "problems": [
-            "2264A"
-          ],
-          "platform_breakdown": {
-            "Codeforces": {
-              "duration_minutes": 15,
-              "duration_str": "15 دقيقة",
-              "subs_count": 1,
-              "ac_count": 1,
-              "pings_count": 0
-            }
-          },
-          "timeline": [
-            {
-              "time": 1789319451000,
-              "time_str": "08:10:51 م",
-              "platform": "Codeforces",
-              "type": "submission",
-              "probNum": "2264A",
-              "problemName": "2264A - Rumb Needs a Hand",
-              "problemUrl": "https://codeforces.com/contest/2264/problem/A",
-              "status": "Accepted",
-              "is_ac": true,
-              "difficulty": 800,
-              "diff_tier": "🟢 سهل",
-              "prob_points": 80
-            }
-          ]
         }
       ]
     },
@@ -30987,26 +30882,14 @@
       "avatar": "https://cdn.vjudge.net.cn/user/avatar/806663?v=1773428288",
       "is_active_now": false,
       "active_platforms_now": [],
-      "last_seen_str": "منذ 6 يوم (25-11-2026 10:37 PM)",
-      "last_seen_ms": 1795635464000,
+      "last_seen_str": "منذ 4 ساعة (04:39 م)",
+      "last_seen_ms": 1796218764000,
       "last_problem_str": "[Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (Online)",
       "all_time_ac": 645,
-      "all_time_score": 301336,
+      "all_time_score": 301356,
       "avg_difficulty": 1568,
       "max_difficulty": 2900,
       "today": {
-        "solved": 0,
-        "subs": 0,
-        "time_minutes": 0,
-        "time_str": "0 دقيقة",
-        "sessions": 0,
-        "problem_points": 0,
-        "avg_difficulty": 0,
-        "max_difficulty": 0,
-        "hardest_problem": "—",
-        "score": 0
-      },
-      "week": {
         "solved": 0,
         "subs": 0,
         "time_minutes": 5,
@@ -31018,17 +30901,29 @@
         "hardest_problem": "—",
         "score": 20
       },
+      "week": {
+        "solved": 0,
+        "subs": 0,
+        "time_minutes": 10,
+        "time_str": "10 دقيقة",
+        "sessions": 2,
+        "problem_points": 0,
+        "avg_difficulty": 0,
+        "max_difficulty": 0,
+        "hardest_problem": "—",
+        "score": 40
+      },
       "month": {
-        "solved": 18,
-        "subs": 27,
-        "time_minutes": 338,
-        "time_str": "5 س و 38 د",
+        "solved": 17,
+        "subs": 25,
+        "time_minutes": 312,
+        "time_str": "5 س و 12 د",
         "sessions": 15,
-        "problem_points": 4595,
-        "avg_difficulty": 1321,
+        "problem_points": 4465,
+        "avg_difficulty": 1340,
         "max_difficulty": 1600,
         "hardest_problem": "372A - Counting Kangaroos is Fun (1600)",
-        "score": 5293
+        "score": 5127
       },
       "peak_hours_str": "الذروة حوالي 08:00 م (مساءً (6م-12ص))",
       "platforms": {
@@ -31038,7 +30933,7 @@
           "url": "https://vjudge.net/user/youssef_97",
           "extra": "",
           "is_online": false,
-          "last_seen_str": "منذ 24 يوم",
+          "last_seen_str": "منذ 25 يوم",
           "last_seen_ms": 1794072382000,
           "acAll": 573,
           "attAll": 580,
@@ -31067,31 +30962,73 @@
           "url": "https://codeforces.com/profile/youssef97_",
           "extra": "Rating: 1476 (specialist)",
           "is_online": false,
-          "last_seen_str": "منذ 6 يوم",
-          "last_seen_ms": 1795635464000,
+          "last_seen_str": "منذ 4 س",
+          "last_seen_ms": 1796218764000,
           "acAll": 90,
           "attAll": 200,
           "today": {
             "solved": 0,
             "subs": 0,
-            "time_str": "0 دقيقة",
-            "time_minutes": 0
+            "time_str": "5 دقيقة",
+            "time_minutes": 5
           },
           "week": {
             "solved": 0,
             "subs": 0,
-            "time_str": "5 دقيقة",
-            "time_minutes": 5
+            "time_str": "10 دقيقة",
+            "time_minutes": 10
           },
           "month": {
-            "solved": 5,
-            "subs": 8,
-            "time_str": "2 س و 21 د",
-            "time_minutes": 141
+            "solved": 4,
+            "subs": 6,
+            "time_str": "1 س و 55 د",
+            "time_minutes": 115
           }
         }
       },
       "sessions": [
+        {
+          "date_iso": "2026-12-02",
+          "month_iso": "2026-12",
+          "date_str": "الأربعاء 2 ديسمبر 2026",
+          "start_str": "04:34 م",
+          "end_str": "04:39 م",
+          "start_ms": 1796218464000,
+          "end_ms": 1796218764000,
+          "duration_minutes": 5,
+          "duration_str": "5 دقيقة (فتح وتصفح المنصة)",
+          "submissions_count": 0,
+          "accepted_count": 0,
+          "pings_count": 1,
+          "problem_points": 0,
+          "score": 20,
+          "problems": [],
+          "platform_breakdown": {
+            "Codeforces": {
+              "duration_minutes": 5,
+              "duration_str": "5 دقيقة",
+              "subs_count": 0,
+              "ac_count": 0,
+              "pings_count": 1
+            }
+          },
+          "timeline": [
+            {
+              "time": 1796218764000,
+              "time_str": "04:39:24 م",
+              "platform": "Codeforces",
+              "type": "online_ping",
+              "probNum": "تصفح المنصة",
+              "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+              "problemUrl": "https://codeforces.com/profile/youssef97_",
+              "status": "Online",
+              "is_ac": false,
+              "difficulty": 0,
+              "diff_tier": "",
+              "prob_points": 0
+            }
+          ]
+        },
         {
           "date_iso": "2026-11-25",
           "month_iso": "2026-11",
@@ -33971,72 +33908,6 @@
               "difficulty": 1500,
               "diff_tier": "🟠 فوق المتوسط",
               "prob_points": 335
-            }
-          ]
-        },
-        {
-          "date_iso": "2026-08-18",
-          "month_iso": "2026-08",
-          "date_str": "الثلاثاء 18 أغسطس 2026",
-          "start_str": "08:30 م",
-          "end_str": "08:55 م",
-          "start_ms": 1787074257000,
-          "end_ms": 1787075726000,
-          "duration_minutes": 24,
-          "duration_str": "24 دقيقة (اتصال متواصل)",
-          "submissions_count": 2,
-          "accepted_count": 2,
-          "pings_count": 0,
-          "problem_points": 745,
-          "score": 794,
-          "problems": [
-            "706D",
-            "set_xor_min"
-          ],
-          "platform_breakdown": {
-            "VJudge": {
-              "duration_minutes": 24,
-              "duration_str": "24 دقيقة",
-              "subs_count": 2,
-              "ac_count": 2,
-              "pings_count": 0
-            },
-            "Codeforces": {
-              "duration_minutes": 15,
-              "duration_str": "15 دقيقة",
-              "subs_count": 1,
-              "ac_count": 1,
-              "pings_count": 0
-            }
-          },
-          "timeline": [
-            {
-              "time": 1787075726000,
-              "time_str": "08:55:26 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "set_xor_min",
-              "problemName": "Yosupo set_xor_min",
-              "problemUrl": "https://vjudge.net/problem/Yosupo-set_xor_min",
-              "status": "Accepted",
-              "is_ac": true,
-              "difficulty": 1200,
-              "diff_tier": "🟣 متوسط",
-              "prob_points": 195
-            },
-            {
-              "time": 1787075157000,
-              "time_str": "08:45:57 م",
-              "platform": "VJudge",
-              "type": "submission",
-              "probNum": "706D",
-              "problemName": "CodeForces 706D",
-              "problemUrl": "https://vjudge.net/problem/CodeForces-706D",
-              "status": "Accepted",
-              "is_ac": true,
-              "difficulty": 1800,
-              "diff_tier": "🔴 صعب",
-              "prob_points": 550
             }
           ]
         }
