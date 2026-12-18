@@ -1,23 +1,23 @@
 # 📊 تقرير متابعة نشاط المتدربين الشامل 24/7 (VJudge + Codeforces + AtCoder + CSES)
-**تاريخ التحديث:** الجمعة 18 ديسمبر 2026 - 10:42 م (بتوقيت مصر - قاعدة الـ 30 دقيقة للاتصال المتواصل)
+**تاريخ التحديث:** السبت 19 ديسمبر 2026 - 02:05 ص (بتوقيت مصر - قاعدة الـ 30 دقيقة للاتصال المتواصل)
 
 ## 🏆 أبطال التدريب (الأعلى نقاطاً):
-- **🥇 بطل اليوم:** **Gamal Megahed** (5153 نقطة — 13 AC، نشط 1 س و 13 د)
-- **🔥 بطل الأسبوع (آخر 7 أيام):** **Gamal Megahed** (8760 نقطة — 23 AC، نشط 4 س و 40 د)
+- **🥇 بطل اليوم:** **Gamal Megahed** (4505 نقطة — 11 AC، نشط 32 دقيقة)
+- **🔥 بطل الأسبوع (آخر 7 أيام):** **Gamal Megahed** (12103 نقطة — 34 AC، نشط 6 س و 53 د)
 - **👑 بطل الشهر (آخر 30 يوماً):** **Youssef Saleh** (25164 نقطة — 55 AC، نشط 20 س و 39 د)
 
 ## 1. جدول الترتيب والملخص العام (مرتب حسب سكور الأسبوع)
 | الترتيب | المتدرب | الحالة | سكور اليوم | سكور 7 أيام | سكور 30 يوماً | المنصات المربوطة |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **🥇 #1** | **Gamal Megahed** | ⚪ غير متصل | **5153 نقطة** (13 AC / 1 س و 13 د) | **8760 نقطة** (23 AC / 4 س و 40 د) | **20270 نقطة** (50 AC / 14 س و 35 د) | VJudge: `gamalmegahed` (805 AC), Codeforces: `PG_Gamal_Kobisy` (118 AC) |
-| **🥈 #2** | **فاطمة الفقي (Fatema)** | ⚪ غير متصل | **4232 نقطة** (12 AC / 47 دقيقة) | **4252 نقطة** (12 AC / 52 دقيقة) | **9596 نقطة** (29 AC / 2 س و 51 د) | VJudge: `Fatemaelfiky1` (498 AC), Codeforces: `Zhraa_` (122 AC) |
-| **🥉 #3** | **esraa** | ⚪ غير متصل | **258 نقطة** (1 AC / 48 دقيقة) | **2405 نقطة** (8 AC / 2 س و 30 د) | **9457 نقطة** (28 AC / 10 س و 7 د) | VJudge: `esraa_emary` (369 AC), Codeforces: `esoo` (94 AC) |
-| **#4** | **Youssef Saleh** | 🟢 متصل (Codeforces) | **60 نقطة** (0 AC / 15 دقيقة) | **1714 نقطة** (4 AC / 2 س و 54 د) | **25164 نقطة** (55 AC / 20 س و 39 د) | VJudge: `Youssef_Saleh` (479 AC), Codeforces: `nerdev` (107 AC), AtCoder: `Nerdev` (72 AC), CSES: `390594` (254 AC) |
+| **🥇 #1** | **Gamal Megahed** | ⚪ غير متصل | **4505 نقطة** (11 AC / 32 دقيقة) | **12103 نقطة** (34 AC / 6 س و 53 د) | **23613 نقطة** (61 AC / 16 س و 48 د) | VJudge: `gamalmegahed` (805 AC), Codeforces: `PG_Gamal_Kobisy` (120 AC) |
+| **🥈 #2** | **esraa** | ⚪ غير متصل | **840 نقطة** (7 AC / 0 دقيقة) | **8116 نقطة** (24 AC / 5 س و 26 د) | **15168 نقطة** (44 AC / 13 س و 3 د) | VJudge: `esraa_emary` (369 AC), Codeforces: `esoo` (99 AC) |
+| **🥉 #3** | **فاطمة الفقي (Fatema)** | ⚪ غير متصل | **3350 نقطة** (6 AC / 20 دقيقة) | **6407 نقطة** (18 AC / 1 س و 12 د) | **11751 نقطة** (35 AC / 3 س و 11 د) | VJudge: `Fatemaelfiky1` (498 AC), Codeforces: `Zhraa_` (123 AC) |
+| **#4** | **Youssef Saleh** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **1714 نقطة** (4 AC / 2 س و 54 د) | **25164 نقطة** (55 AC / 20 س و 39 د) | VJudge: `Youssef_Saleh` (479 AC), Codeforces: `nerdev` (107 AC), AtCoder: `Nerdev` (72 AC), CSES: `390594` (254 AC) |
 | **#5** | **عمر عوض صابر (Omar)** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **1267 نقطة** (2 AC / 1 س و 22 د) | **2978 نقطة** (8 AC / 7 س و 8 د) | VJudge: `Omar_Awad_Saber` (509 AC), Codeforces: `Lumino` (98 AC), AtCoder: `Lumino` (24 AC) |
-| **#6** | **إسراء عبد الحق (Israa)** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **445 نقطة** (2 AC / 1 س و 20 د) | **616 نقطة** (3 AC / 1 س و 41 د) | VJudge: `Israa_abdelhaq` (227 AC), Codeforces: `Isabella_` (98 AC), AtCoder: `Isabella_` (1 AC) |
-| **#7** | **Abdelrahman Saber** | ⚪ غير متصل | **90 نقطة** (0 AC / 30 دقيقة) | **270 نقطة** (0 AC / 1 س و 15 د) | **736 نقطة** (0 AC / 3 س و 16 د) | VJudge: `4aii_Blabn` (421 AC), Codeforces: `4aii_Blabn` (120 AC) |
-| **#8** | **Abdelhamid** | ⚪ غير متصل | **40 نقطة** (0 AC / 10 دقيقة) | **260 نقطة** (0 AC / 1 س و 5 د) | **12285 نقطة** (27 AC / 12 س و 10 د) | VJudge: `abdelhamid1` (365 AC), Codeforces: `Abdelhamid_` (100 AC), AtCoder: `Abdelhamid` (59 AC) |
-| **#9** | **Mohab** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **140 نقطة** (0 AC / 35 دقيقة) | **6713 نقطة** (19 AC / 9 س و 18 د) | VJudge: `Mo_hab` (388 AC), Codeforces: `Mo_hab` (146 AC), AtCoder: `Mo_hab` (25 AC) |
+| **#6** | **Abdelhamid** | ⚪ غير متصل | **683 نقطة** (2 AC / 23 دقيقة) | **923 نقطة** (2 AC / 1 س و 23 د) | **12968 نقطة** (29 AC / 12 س و 33 د) | VJudge: `abdelhamid1` (365 AC), Codeforces: `Abdelhamid_` (99 AC), AtCoder: `Abdelhamid` (59 AC) |
+| **#7** | **إسراء عبد الحق (Israa)** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **445 نقطة** (2 AC / 1 س و 20 د) | **616 نقطة** (3 AC / 1 س و 41 د) | VJudge: `Israa_abdelhaq` (227 AC), Codeforces: `Isabella_` (98 AC), AtCoder: `Isabella_` (1 AC) |
+| **#8** | **Abdelrahman Saber** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **270 نقطة** (0 AC / 1 س و 15 د) | **736 نقطة** (0 AC / 3 س و 16 د) | VJudge: `4aii_Blabn` (421 AC), Codeforces: `4aii_Blabn` (120 AC) |
+| **#9** | **Mohab** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **160 نقطة** (0 AC / 40 دقيقة) | **6706 نقطة** (19 AC / 9 س و 11 د) | VJudge: `Mo_hab` (388 AC), Codeforces: `Mo_hab` (146 AC), AtCoder: `Mo_hab` (25 AC) |
 | **#10** | **youssef** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **80 نقطة** (0 AC / 20 دقيقة) | **1814 نقطة** (5 AC / 2 س و 9 د) | VJudge: `youssef_97` (574 AC), Codeforces: `youssef97_` (91 AC) |
 | **#11** | **seif lashin** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **40 نقطة** (0 AC / 10 دقيقة) | **886 نقطة** (3 AC / 1 س و 11 د) | VJudge: `seiflashin` (520 AC), Codeforces: `seiflashin` (90 AC), AtCoder: `seiflashin` (100 AC) |
 | **#12** | **عمرو خالد (Amr)** | ⚪ غير متصل | **0 نقطة** (0 AC / 0 دقيقة) | **20 نقطة** (0 AC / 5 دقيقة) | **1361 نقطة** (3 AC / 2 س و 6 د) | VJudge: `Amr2Khaled` (305 AC), Codeforces: `SHANKS-A` (97 AC), AtCoder: `SHANKS_A` (1 AC) |
@@ -65,7 +65,8 @@
 ### 👤 فاطمة الفقي (Fatema)
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| الجمعة 18 ديسمبر 2026 | 03:21 م | 04:08 م | 47 دقيقة (اتصال متواصل) | **Codeforces**: 47 دقيقة (12 AC) | `04:08:32 م` [Codeforces] 1851F - Lisa and the Martians (**Accepted**)<br>`04:02:13 م` [Codeforces] 579A - Raising Bacteria (**Accepted**)<br>`03:56:46 م` [Codeforces] 1879D - Sum of XOR Functions (**Accepted**)<br>`03:55:23 م` [Codeforces] 1732C1 - Sheikh (Easy version) (**Accepted**)<br>`03:54:43 م` [Codeforces] 1879D - Sum of XOR Functions (**Compilation Error**)<br>`03:54:06 م` [Codeforces] 1957B - A BIT of a Construction (**Accepted**) |
+| السبت 19 ديسمبر 2026 | 12:04 ص | 12:24 ص | 20 دقيقة (اتصال متواصل) | **Codeforces**: 20 دقيقة (1 AC) | `12:24:43 ص` [Codeforces] 245H - Queries for Number of Palindromes (**Accepted**)<br>`12:22:33 ص` [Codeforces] 245H - Queries for Number of Palindromes (**Memory Limit Exceeded**)<br>`12:19:26 ص` [Codeforces] 245H - Queries for Number of Palindromes (**Wrong Answer**) |
+| الجمعة 18 ديسمبر 2026 | 03:21 م | 04:08 م | 47 دقيقة (اتصال متواصل) | **VJudge**: 47 دقيقة (17 AC)<br>**Codeforces**: 47 دقيقة (12 AC) | `04:08:30 م` [VJudge] CodeForces 1851F (**Accepted**)<br>`04:02:11 م` [VJudge] CodeForces 579A (**Accepted**)<br>`03:56:45 م` [VJudge] CodeForces 1879D (**Accepted**)<br>`03:55:22 م` [VJudge] CodeForces 1732C1 (**Accepted**)<br>`03:54:41 م` [VJudge] CodeForces 1879D (**Compilation error**)<br>`03:54:05 م` [VJudge] CodeForces 1957B (**Accepted**) |
 | الثلاثاء 15 ديسمبر 2026 | 12:18 ص | 12:23 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `12:23:54 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الأحد 6 ديسمبر 2026 | 11:45 م | 11:50 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `11:50:38 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الخميس 3 ديسمبر 2026 | 06:26 م | 07:30 م | 1 س و 4 د (اتصال متواصل) | **VJudge**: 1 س و 4 د (16 AC)<br>**Codeforces**: 1 س و 4 د (7 AC) | `07:30:25 م` [VJudge] CodeForces 381A (**Accepted**)<br>`07:28:25 م` [VJudge] CodeForces 372A (**Accepted**)<br>`07:26:53 م` [VJudge] CodeForces 253B (**Wrong answer on test 1**)<br>`07:25:21 م` [VJudge] CodeForces 253B (**Wrong answer on test 1**)<br>`07:22:11 م` [VJudge] CodeForces 253B (**Wrong answer on test 1**)<br>`07:19:45 م` [VJudge] CodeForces 253B (**Memory limit exceeded on test 1**) |
@@ -79,7 +80,6 @@
 | الأحد 15 نوفمبر 2026 | 07:43 ص | 07:48 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `07:48:26 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الخميس 5 نوفمبر 2026 | 11:58 م | 01:19 ص | 1 س و 21 د (اتصال متواصل) | **VJudge**: 1 س و 21 د (23 AC)<br>**Codeforces**: 1 س و 1 د (4 AC) | `01:19:13 ص` [VJudge] UVA 524 (**Accepted**)<br>`01:17:07 ص` [VJudge] AtCoder abc206_b (**Accepted**)<br>`01:16:54 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`01:16:01 ص` [VJudge] AtCoder abc196_b (**Accepted**)<br>`01:15:18 ص` [VJudge] AtCoder abc191_b (**Accepted**)<br>`01:12:11 ص` [VJudge] AtCoder abc193_b (**Accepted**) |
 | السبت 31 أكتوبر 2026 | 07:14 م | 07:19 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `07:19:15 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| الجمعة 30 أكتوبر 2026 | 06:29 م | 07:54 م | 1 س و 25 د (اتصال متواصل) | **VJudge**: 1 س و 19 د (5 AC)<br>**Codeforces**: 1 س و 12 د (4 AC) | `07:54:55 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`07:48:37 م` [VJudge] CodeForces 1679C (**Accepted**)<br>`07:39:48 م` [VJudge] CodeForces 1872E (**Accepted**)<br>`07:35:53 م` [VJudge] CodeForces 1902D (**Accepted**)<br>`07:32:00 م` [VJudge] Gym 105242B (**Accepted**)<br>`07:05:01 م` [VJudge] Gym 105242B (**Wrong answer on test 2**) |
 
 ### 👤 عمرو خالد (Amr)
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
@@ -122,6 +122,7 @@
 ### 👤 Abdelhamid
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
 | :--- | :---: | :---: | :---: | :--- | :--- |
+| السبت 19 ديسمبر 2026 | 12:19 ص | 12:42 ص | 23 دقيقة (اتصال متواصل) | **Codeforces**: 23 دقيقة (2 AC) | `12:42:04 ص` [Codeforces] 1946C - Tree Cutting (**Accepted**)<br>`12:40:04 ص` [Codeforces] 1372B - Omkar and Last Class of Math (**Accepted**)<br>`12:24:25 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الجمعة 18 ديسمبر 2026 | 06:56 ص | 07:01 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `07:01:42 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الجمعة 18 ديسمبر 2026 | 04:11 ص | 04:16 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `04:16:30 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الخميس 17 ديسمبر 2026 | 10:34 م | 10:39 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `10:39:10 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
@@ -136,30 +137,30 @@
 | الأحد 13 ديسمبر 2026 | 02:11 م | 02:16 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `02:16:31 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الجمعة 11 ديسمبر 2026 | 10:52 م | 10:57 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `10:57:50 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الخميس 10 ديسمبر 2026 | 09:05 م | 09:10 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `09:10:08 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| الخميس 10 ديسمبر 2026 | 01:07 ص | 01:12 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `01:12:49 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 
 ### 👤 esraa
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| الجمعة 18 ديسمبر 2026 | 06:12 م | 06:55 م | 43 دقيقة (اتصال متواصل) | **Codeforces**: 43 دقيقة (1 AC) | `06:55:54 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`06:52:56 م` [Codeforces] 1957B - A BIT of a Construction (**Accepted**)<br>`06:44:30 م` [Codeforces] 1957B - A BIT of a Construction (**Wrong Answer**)<br>`06:42:21 م` [Codeforces] 1957B - A BIT of a Construction (**Wrong Answer**)<br>`06:27:26 م` [Codeforces] 1957B - A BIT of a Construction (**Wrong Answer**) |
+| الجمعة 18 ديسمبر 2026 | 10:33 م | 11:16 م | 42 دقيقة (اتصال متواصل) | **VJudge**: 42 دقيقة (7 AC)<br>**Codeforces**: 42 دقيقة (7 AC) | `11:16:07 م` [VJudge] CodeForces 1556D (**Accepted**)<br>`11:14:13 م` [VJudge] CodeForces 1732C1 (**Accepted**)<br>`11:11:50 م` [VJudge] CodeForces 1918C (**Accepted**)<br>`11:10:16 م` [VJudge] CodeForces 1981B (**Accepted**)<br>`11:06:33 م` [VJudge] CodeForces 1851F (**Accepted**)<br>`10:58:57 م` [VJudge] CodeForces 1879D (**Accepted**) |
+| الجمعة 18 ديسمبر 2026 | 06:12 م | 06:55 م | 44 دقيقة (اتصال متواصل) | **VJudge**: 40 دقيقة (1 AC)<br>**Codeforces**: 44 دقيقة (1 AC) | `06:55:54 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`06:52:54 م` [VJudge] CodeForces 1957B (**Accepted**)<br>`06:44:27 م` [VJudge] CodeForces 1957B (**Wrong answer on test 1**)<br>`06:42:19 م` [VJudge] CodeForces 1957B (**Wrong answer on test 1**)<br>`06:27:24 م` [VJudge] CodeForces 1957B (**Wrong answer on test 1**) |
 | الجمعة 18 ديسمبر 2026 | 08:04 ص | 08:09 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `08:09:18 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| الخميس 17 ديسمبر 2026 | 09:50 م | 09:55 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `09:55:42 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| الخميس 17 ديسمبر 2026 | 05:06 م | 05:21 م | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `05:21:25 م` [Codeforces] 1368D - AND, OR and square sum (**Accepted**) |
+| الخميس 17 ديسمبر 2026 | 08:59 م | 09:59 م | 1 ساعة (اتصال متواصل) | **VJudge**: 1 ساعة (5 AC)<br>**Codeforces**: 5 دقيقة (0 AC) | `09:59:24 م` [VJudge] HackerRank the-great-xor (**Accepted**)<br>`09:58:14 م` [VJudge] HackerRank the-great-xor (**Wrong Answer**)<br>`09:55:42 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`09:51:14 م` [VJudge] AtCoder abc171_e (**Accepted**)<br>`09:41:52 م` [VJudge] HackerRank maximizing-xor (**Accepted**)<br>`09:22:20 م` [VJudge] HackerRank sum-vs-xor (**Accepted**) |
+| الخميس 17 ديسمبر 2026 | 05:06 م | 05:49 م | 43 دقيقة (اتصال متواصل) | **VJudge**: 43 دقيقة (2 AC)<br>**Codeforces**: 15 دقيقة (1 AC) | `05:49:14 م` [VJudge] AtCoder arc061_a (**Accepted**)<br>`05:21:22 م` [VJudge] CodeForces 1368D (**Accepted**) |
+| الخميس 17 ديسمبر 2026 | 04:20 م | 04:48 م | 28 دقيقة (اتصال متواصل) | **VJudge**: 28 دقيقة (2 AC) | `04:48:43 م` [VJudge] CodeChef NXS2 (**Accepted**)<br>`04:35:34 م` [VJudge] SPOJ ELIS (**Accepted**) |
 | الخميس 17 ديسمبر 2026 | 09:50 ص | 09:55 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `09:55:40 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الإثنين 14 ديسمبر 2026 | 05:49 ص | 05:54 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `05:54:29 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| الأحد 13 ديسمبر 2026 | 09:18 م | 10:15 م | 57 دقيقة (اتصال متواصل) | **Codeforces**: 57 دقيقة (5 AC) | `10:15:26 م` [Codeforces] 484A - Bits (**Accepted**)<br>`10:10:45 م` [Codeforces] 484A - Bits (**Wrong Answer**)<br>`10:04:30 م` [Codeforces] 484A - Bits (**Wrong Answer**)<br>`10:02:07 م` [Codeforces] 484A - Bits (**Wrong Answer**)<br>`09:58:11 م` [Codeforces] 96B - Lucky Numbers (easy) (**Accepted**)<br>`09:57:56 م` [Codeforces] 484A - Bits (**Wrong Answer**) |
-| السبت 12 ديسمبر 2026 | 03:44 ص | 03:59 ص | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `03:59:54 ص` [Codeforces] 579A - Raising Bacteria (**Accepted**) |
+| الأحد 13 ديسمبر 2026 | 09:18 م | 10:37 م | 1 س و 19 د (اتصال متواصل) | **VJudge**: 1 س و 19 د (6 AC)<br>**Codeforces**: 57 دقيقة (5 AC) | `10:37:31 م` [VJudge] UVA 12455 (**Accepted**)<br>`10:15:25 م` [VJudge] CodeForces 484A (**Accepted**)<br>`10:10:43 م` [VJudge] CodeForces 484A (**Wrong answer on test 2**)<br>`10:04:27 م` [VJudge] CodeForces 484A (**Wrong answer on test 2**)<br>`10:02:06 م` [VJudge] CodeForces 484A (**Wrong answer on test 1**)<br>`09:58:10 م` [VJudge] CodeForces 96B (**Accepted**) |
+| السبت 12 ديسمبر 2026 | 03:44 ص | 03:59 ص | 15 دقيقة (اتصال متواصل) | **VJudge**: 15 دقيقة (1 AC)<br>**Codeforces**: 15 دقيقة (1 AC) | `03:59:51 ص` [VJudge] CodeForces 579A (**Accepted**) |
 | الخميس 3 ديسمبر 2026 | 12:37 م | 02:14 م | 1 س و 37 د (اتصال متواصل) | **VJudge**: 1 س و 37 د (4 AC) | `02:14:24 م` [VJudge] CSES 1076 (**Accepted**)<br>`02:02:41 م` [VJudge] CSES 3219 (**Accepted**)<br>`01:46:39 م` [VJudge] CSES 3405 (**Accepted**)<br>`01:16:54 م` [VJudge] CSES 3405 (**Time limit exceeded**)<br>`01:14:18 م` [VJudge] CSES 3405 (**Time limit exceeded**)<br>`01:09:52 م` [VJudge] CSES 3405 (**Time limit exceeded**) |
 | الأربعاء 2 ديسمبر 2026 | 11:36 م | 11:51 م | 15 دقيقة (اتصال متواصل) | **VJudge**: 15 دقيقة (1 AC) | `11:51:19 م` [VJudge] CSES 3222 (**Accepted**) |
 | الأربعاء 2 ديسمبر 2026 | 08:38 م | 08:53 م | 15 دقيقة (اتصال متواصل) | **VJudge**: 15 دقيقة (1 AC)<br>**Codeforces**: 15 دقيقة (1 AC) | `08:53:13 م` [VJudge] CodeForces 1955D (**Accepted**) |
 | الثلاثاء 1 ديسمبر 2026 | 03:17 ص | 03:22 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `03:22:24 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الإثنين 30 نوفمبر 2026 | 03:59 م | 04:14 م | 15 دقيقة (اتصال متواصل) | **VJudge**: 15 دقيقة (1 AC)<br>**Codeforces**: 15 دقيقة (1 AC) | `04:14:55 م` [VJudge] CodeForces 1676F (**Accepted**) |
-| الأحد 29 نوفمبر 2026 | 11:22 ص | 11:58 ص | 36 دقيقة (اتصال متواصل) | **VJudge**: 36 دقيقة (2 AC) | `11:58:55 ص` [VJudge] CSES 3220 (**Accepted**)<br>`11:37:25 ص` [VJudge] CSES 2428 (**Accepted**) |
-| السبت 28 نوفمبر 2026 | 01:20 م | 01:44 م | 24 دقيقة (اتصال متواصل) | **VJudge**: 22 دقيقة (1 AC)<br>**Codeforces**: 5 دقيقة (0 AC) | `01:44:12 م` [VJudge] CSES 1641 (**Accepted**)<br>`01:40:03 م` [VJudge] CSES 1641 (**Wrong answer**)<br>`01:37:36 م` [VJudge] CSES 1641 (**Wrong answer**)<br>`01:25:22 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 
 ### 👤 Mohab
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
 | :--- | :---: | :---: | :---: | :--- | :--- |
+| الجمعة 18 ديسمبر 2026 | 10:56 م | 11:01 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `11:01:57 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الخميس 17 ديسمبر 2026 | 09:02 م | 09:07 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `09:07:23 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الخميس 17 ديسمبر 2026 | 04:19 م | 04:24 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `04:24:54 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الأربعاء 16 ديسمبر 2026 | 10:23 م | 10:28 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `10:28:34 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
@@ -174,16 +175,18 @@
 | الإثنين 7 ديسمبر 2026 | 07:15 ص | 07:20 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `07:20:57 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الأحد 6 ديسمبر 2026 | 12:04 ص | 12:34 ص | 30 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 30 دقيقة (0 AC) | `12:34:37 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`12:09:36 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | السبت 5 ديسمبر 2026 | 08:05 م | 08:10 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `08:10:28 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| السبت 5 ديسمبر 2026 | 06:20 ص | 06:42 ص | 22 دقيقة (اتصال متواصل) | **Codeforces**: 22 دقيقة (3 AC) | `06:42:41 ص` [Codeforces] 1829H - Don't Blame Me (**Accepted**)<br>`06:37:17 ص` [Codeforces] 2114E - Kirei Attacks the Estate (**Accepted**)<br>`06:29:54 ص` [Codeforces] 2173C - Kanade's Perfect Multiples (**Accepted**)<br>`06:25:52 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 
 ### 👤 Gamal Megahed
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| الجمعة 18 ديسمبر 2026 | 08:24 م | 08:46 م | 22 دقيقة (اتصال متواصل) | **Codeforces**: 22 دقيقة (8 AC) | `08:46:47 م` [Codeforces] 1918C - XOR-distance (**Accepted**)<br>`08:46:26 م` [Codeforces] 1556D - Take a Guess (**Accepted**)<br>`08:44:39 م` [Codeforces] 1981B - Turtle and an Infinite Sequence (**Accepted**)<br>`08:43:28 م` [Codeforces] 1851F - Lisa and the Martians (**Accepted**)<br>`08:42:27 م` [Codeforces] 1556D - Take a Guess (**Idleness Limit Exceeded**)<br>`08:40:36 م` [Codeforces] 1732C1 - Sheikh (Easy version) (**Accepted**) |
-| الجمعة 18 ديسمبر 2026 | 06:25 م | 06:50 م | 25 دقيقة (اتصال متواصل) | **Codeforces**: 25 دقيقة (1 AC) | `06:50:35 م` [Codeforces] 1368D - AND, OR and square sum (**Accepted**)<br>`06:42:53 م` [Codeforces] 1368D - AND, OR and square sum (**Wrong Answer**)<br>`06:40:19 م` [Codeforces] 1368D - AND, OR and square sum (**Wrong Answer**) |
-| الجمعة 18 ديسمبر 2026 | 04:41 م | 05:07 م | 26 دقيقة (اتصال متواصل) | **Codeforces**: 26 دقيقة (4 AC) | `05:07:17 م` [Codeforces] 484A - Bits (**Accepted**)<br>`04:57:36 م` [Codeforces] 476B - Dreamoon and WiFi (**Accepted**)<br>`04:57:04 م` [Codeforces] 96B - Lucky Numbers (easy) (**Accepted**)<br>`04:56:07 م` [Codeforces] 550B - Preparing Olympiad (**Accepted**) |
-| الأحد 13 ديسمبر 2026 | 11:29 م | 11:44 م | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `11:44:32 م` [Codeforces] 1421A - XORwice (**Accepted**) |
-| الأحد 13 ديسمبر 2026 | 10:02 م | 10:27 م | 25 دقيقة (اتصال متواصل) | **Codeforces**: 25 دقيقة (1 AC) | `10:27:27 م` [Codeforces] 579A - Raising Bacteria (**Accepted**)<br>`10:17:32 م` [Codeforces] 1421A - XORwice (**Compilation Error**) |
+| السبت 19 ديسمبر 2026 | 12:32 ص | 12:49 ص | 17 دقيقة (اتصال متواصل) | **Codeforces**: 17 دقيقة (1 AC) | `12:49:58 ص` [Codeforces] 1970C2 - Game on Tree (Medium) (**Accepted**)<br>`12:47:53 ص` [Codeforces] 1970C2 - Game on Tree (Medium) (**Wrong Answer**) |
+| الجمعة 18 ديسمبر 2026 | 11:54 م | 12:09 ص | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `12:09:43 ص` [Codeforces] 2185E - The Robotic Rush (**Accepted**) |
+| الجمعة 18 ديسمبر 2026 | 07:56 م | 08:46 م | 51 دقيقة (اتصال متواصل) | **VJudge**: 51 دقيقة (10 AC)<br>**Codeforces**: 22 دقيقة (8 AC) | `08:46:45 م` [VJudge] CodeForces 1918C (**Accepted**)<br>`08:46:25 م` [VJudge] CodeForces 1556D (**Accepted**)<br>`08:44:38 م` [VJudge] CodeForces 1981B (**Accepted**)<br>`08:43:26 م` [VJudge] CodeForces 1851F (**Accepted**)<br>`08:42:26 م` [VJudge] CodeForces 1556D (**Idleness limit exceeded on test 1**)<br>`08:40:35 م` [VJudge] CodeForces 1732C1 (**Accepted**) |
+| الجمعة 18 ديسمبر 2026 | 06:25 م | 07:28 م | 1 س و 3 د (اتصال متواصل) | **VJudge**: 53 دقيقة (5 AC)<br>**Codeforces**: 25 دقيقة (1 AC) | `07:28:22 م` [VJudge] HackerRank flipping-bits (**Accepted**)<br>`07:25:11 م` [VJudge] HackerRank maximizing-xor (**Accepted**)<br>`07:16:18 م` [VJudge] AtCoder abc171_e (**Accepted**)<br>`07:05:05 م` [VJudge] CodeChef NXS2 (**Accepted**)<br>`06:50:32 م` [VJudge] CodeForces 1368D (**Accepted**)<br>`06:42:53 م` [Codeforces] 1368D - AND, OR and square sum (**Wrong Answer**) |
+| الجمعة 18 ديسمبر 2026 | 04:41 م | 05:26 م | 45 دقيقة (اتصال متواصل) | **VJudge**: 45 دقيقة (6 AC)<br>**Codeforces**: 26 دقيقة (4 AC) | `05:26:28 م` [VJudge] SPOJ ELIS (**Accepted**)<br>`05:25:45 م` [VJudge] AtCoder arc061_a (**Accepted**)<br>`05:07:15 م` [VJudge] CodeForces 484A (**Accepted**)<br>`04:57:35 م` [VJudge] CodeForces 476B (**Accepted**)<br>`04:57:03 م` [VJudge] CodeForces 96B (**Accepted**)<br>`04:56:01 م` [VJudge] CodeForces 550B (**Accepted**) |
+| الجمعة 18 ديسمبر 2026 | 03:56 م | 04:11 م | 15 دقيقة (اتصال متواصل) | **VJudge**: 15 دقيقة (1 AC) | `04:11:39 م` [VJudge] UVA 12455 (**Accepted**) |
+| الأحد 13 ديسمبر 2026 | 11:29 م | 11:44 م | 15 دقيقة (اتصال متواصل) | **VJudge**: 15 دقيقة (1 AC)<br>**Codeforces**: 15 دقيقة (1 AC) | `11:44:30 م` [VJudge] CodeForces 1421A (**Accepted**) |
+| الأحد 13 ديسمبر 2026 | 10:02 م | 10:27 م | 25 دقيقة (اتصال متواصل) | **VJudge**: 25 دقيقة (1 AC)<br>**Codeforces**: 25 دقيقة (1 AC) | `10:27:26 م` [VJudge] CodeForces 579A (**Accepted**)<br>`10:17:30 م` [VJudge] CodeForces 1421A (**Compilation error**) |
 | الأحد 13 ديسمبر 2026 | 02:24 م | 03:41 م | 1 س و 17 د (اتصال متواصل) | **Codeforces**: 1 س و 17 د (4 AC) | `03:41:45 م` [Codeforces] 1883E - Look Back (**Accepted**)<br>`03:39:13 م` [Codeforces] 1883E - Look Back (**Wrong Answer**)<br>`03:30:53 م` [Codeforces] 1883E - Look Back (**Time Limit Exceeded**)<br>`03:27:30 م` [Codeforces] 1883D - In Love (**Accepted**)<br>`03:01:11 م` [Codeforces] 1899E - Queue Sort (**Accepted**)<br>`02:41:18 م` [Codeforces] 981C - Useful Decomposition (**Accepted**) |
 | السبت 12 ديسمبر 2026 | 10:47 م | 11:16 م | 29 دقيقة (اتصال متواصل) | **Codeforces**: 29 دقيقة (1 AC) | `11:16:35 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**)<br>`11:07:48 م` [Codeforces] 1829H - Don't Blame Me (**Accepted**)<br>`11:02:58 م` [Codeforces] 1829H - Don't Blame Me (**Time Limit Exceeded**) |
 | السبت 12 ديسمبر 2026 | 10:13 م | 10:28 م | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `10:28:01 م` [Codeforces] 2114E - Kirei Attacks the Estate (**Accepted**) |
@@ -191,9 +194,6 @@
 | الجمعة 11 ديسمبر 2026 | 07:39 م | 07:44 م | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `07:44:17 م` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
 | الجمعة 11 ديسمبر 2026 | 04:58 م | 05:38 م | 39 دقيقة (اتصال متواصل) | **Codeforces**: 39 دقيقة (0 AC) | `05:38:04 م` [Codeforces] 1922E - Increasing Subsequences (**Wrong Answer**)<br>`05:36:24 م` [Codeforces] 1922E - Increasing Subsequences (**Wrong Answer**)<br>`05:13:59 م` [Codeforces] 1922E - Increasing Subsequences (**Wrong Answer**) |
 | الجمعة 11 ديسمبر 2026 | 04:21 م | 04:36 م | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `04:36:38 م` [Codeforces] 2028D - Alice's Adventures in Cards (**Accepted**) |
-| الجمعة 11 ديسمبر 2026 | 12:04 ص | 12:09 ص | 5 دقيقة (فتح وتصفح المنصة) | **Codeforces**: 5 دقيقة (0 AC) | `12:09:38 ص` [Codeforces] 👁️ فاتح كود فورسز (متصل أونلاين) (**Online**) |
-| الخميس 10 ديسمبر 2026 | 11:03 م | 11:18 م | 15 دقيقة (اتصال متواصل) | **Codeforces**: 15 دقيقة (1 AC) | `11:18:50 م` [Codeforces] 2173C - Kanade's Perfect Multiples (**Accepted**) |
-| الخميس 10 ديسمبر 2026 | 09:32 م | 10:16 م | 45 دقيقة (اتصال متواصل) | **Codeforces**: 45 دقيقة (2 AC) | `10:16:34 م` [Codeforces] 1986D - Mathematical Problem (**Accepted**)<br>`10:12:50 م` [Codeforces] 1986D - Mathematical Problem (**Wrong Answer**)<br>`10:11:02 م` [Codeforces] 1986D - Mathematical Problem (**Wrong Answer**)<br>`09:47:01 م` [Codeforces] 2227F - It Just Keeps Going Sideways (**Accepted**) |
 
 ### 👤 Abdelrahman Saber
 | التاريخ | من | إلى | مدة النشاط | تفصيل المنصات | المسائل بالتوقيت |
