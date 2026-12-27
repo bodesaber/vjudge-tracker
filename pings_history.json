@@ -1303,6 +1303,17 @@
       "is_ac": false
     },
     {
+      "id": "ping_cf_1798309461000",
+      "type": "online_ping",
+      "platform": "Codeforces",
+      "time": 1798309461000,
+      "probNum": "تصفح المنصة",
+      "problemName": "👁️ فاتح كود فورسز (متصل أونلاين)",
+      "problemUrl": "https://codeforces.com/profile/Zhraa_",
+      "status": "Online",
+      "is_ac": false
+    },
+    {
       "id": "ping_cf_1798310060000",
       "type": "online_ping",
       "platform": "Codeforces",
